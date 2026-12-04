@@ -1,49 +1,57 @@
-## 🧡 Hello from NLnet Labs!
+# NLnet Labs
 
-Founded in 1999, NLnet Labs is an independent, non-profit foundation
-based in the Netherlands. Our mission is to make the core of the Internet a
-better, safer place by developing open-source software, through applied
-research and by promoting and contributing to open standards.
+We build and maintain open-source software for the Internet’s DNS and routing
+infrastructure. Founded in 1999, NLnet Labs is an independent, non-profit
+foundation based in the Netherlands. We also conduct research, develop standards
+and support the Internet community. Our work is funded by the Internet industry
+through [support contracts](https://www.nlnetlabs.nl/services/contracts/),
+[donations](https://www.nlnetlabs.nl/funding/) and [paid feature
+development](https://www.nlnetlabs.nl/funding/).
 
-### 🌱 Sustainable Open-Source
+## DNS and DNSSEC
 
-We believe in sustainable open-source software. NLnet Labs is not owned by a
-commercial organisation. We operate independently with 16 full-time
-developers and researchers on staff. We are funded by organisations who rely
-on our software and by those who think our work is important.
+| Project | What it is | Documentation |
+| --- | --- | --- |
+| [Unbound](https://github.com/NLnetLabs/unbound) | A resilient, versatile recursive DNS resolver | [User manual](https://unbound.docs.nlnetlabs.nl/) |
+| [NSD](https://github.com/NLnetLabs/nsd) | A fast, dependable authoritative DNS server | [User manual](https://nsd.docs.nlnetlabs.nl/) |
+| [Cascade](https://github.com/NLnetLabs/cascade) | A flexible DNSSEC signer with operational safeguards | [User manual](https://cascade.docs.nlnetlabs.nl/) |
 
-### 🤝 Our Commitment to You
+Running OpenDNSSEC? See the [end-of-life roadmap and migration
+guidance](https://www.nlnetlabs.nl/news/2025/Oct/03/opendnssec-eol-announcement/).
 
-- Our software is, and always will be, open-source with a liberal license
-- We will have at least two developers on each of our projects
-- You will always get all features for free, we will never adopt a "freemium"
-  model
-- We will only develop functionality that serves the general benefit of the
-  Internet community
-- Because our software is used in mission critical environments, we offer
-  support services with a service-level agreement
-- We guarantee continued maintenance of our software for at least two years
-  in the unlikely event all funding would disappear
+## Routing and RPKI
 
-### 🫶 Support our Work
+| Project | What it is | Documentation |
+| --- | --- | --- |
+| [Krill](https://github.com/NLnetLabs/krill) | Publish and manage your RPKI authorisations | [User manual](https://krill.docs.nlnetlabs.nl/) |
+| [Routinator](https://github.com/NLnetLabs/routinator) | RPKI validation for informed routing decisions | [User manual](https://routinator.docs.nlnetlabs.nl/en/stable/) |
+| [Rotonda](https://codeberg.org/NLnetLabs/rotonda) | Collect, explore and monitor your BGP routing data | [User manual](https://rotonda.docs.nlnetlabs.nl/) |
 
-We cannot do any of our work without your support. If you depend on our
-software, please consider purchasing [professional support
-and consultancy services with a service-level
-agreement](https://www.nlnetlabs.nl/services/contracts/) for one of our
-products, [sponsoring](https://www.nlnetlabs.nl/sponsors/) the development of
-new software or a feature for an existing product, or through a 
-[donation](https://www.nlnetlabs.nl/funding/).
+Building on our software? Explore [domain](https://github.com/NLnetLabs/domain),
+our DNS library for Rust, [dnst](https://github.com/NLnetLabs/dnst), our DNS
+command-line toolkit, and [Roto](https://codeberg.org/NLnetLabs/roto), our
+statically-typed, compiled embedded scripting language for Rust.
 
-### 🌈 A Vibrant Community
+## Maintenance, security and professional support
 
-At NLnet Labs, we are [committed](https://www.nlnetlabs.nl/conduct/) to an
-open mindset that encourages anyone to contribute to our software and
-discussions on Internet technology. To exchange ideas you can use our 
-[Discourse community forum](https://community.nlnetlabs.nl/), find us on
-[Mastodon](https://social.nlnetlabs.nl/@nlnetlabs) or use one of our [mailing
-lists](https://www.nlnetlabs.nl/support/mailing-lists/). 
+Our software is open source, and every feature is freely available.
+Organisations running our software in critical infrastructure can get direct
+access to the developers through [professional support
+agreements](https://www.nlnetlabs.nl/services/contracts/), with defined response
+times and advance security vulnerability notices under non-disclosure. These
+agreements help fund ongoing development and maintenance for everyone.
 
-You are likely to run into one of us in real-life at industry events such as 
-IETF or ICANN meetings, or at operator meetings such as RIPE or 
-DNS-OARC. We'd love to discuss ideas and hear your feedback!
+- [Report a vulnerability privately](https://www.nlnetlabs.nl/security-report/)
+  or [read our security
+  advisories](https://www.nlnetlabs.nl/support/security-advisories/).
+- See our [software support
+  policy](https://www.nlnetlabs.nl/support/software-support-policy/) and [our
+  role as an Open-Source Software Steward under the EU Cyber Resilience
+  Act](https://www.nlnetlabs.nl/support/compliance/).
+
+## Get involved
+
+Ask questions and follow release announcements on the [community
+forum](https://community.nlnetlabs.nl/). Use the project repositories to report
+bugs and contribute code or documentation. Our [Code of
+Conduct](https://www.nlnetlabs.nl/conduct/) applies across our community spaces.
