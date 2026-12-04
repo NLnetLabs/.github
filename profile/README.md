@@ -16,9 +16,6 @@ development](https://www.nlnetlabs.nl/funding/).
 | [NSD](https://github.com/NLnetLabs/nsd) | A fast, dependable authoritative DNS server | [User manual](https://nsd.docs.nlnetlabs.nl/) |
 | [Cascade](https://github.com/NLnetLabs/cascade) | A flexible DNSSEC signer with operational safeguards | [User manual](https://cascade.docs.nlnetlabs.nl/) |
 
-Running OpenDNSSEC? See the [end-of-life roadmap and migration
-guidance](https://www.nlnetlabs.nl/news/2025/Oct/03/opendnssec-eol-announcement/).
-
 ## Routing and RPKI
 
 | Project | What it is | Documentation |
